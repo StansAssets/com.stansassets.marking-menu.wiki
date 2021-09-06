@@ -1,1 +1,1 @@
-To start to use the plugin you need to open settings (Stan's Assets -> Marking Menu -> Settings). In settings, you need to toggle On "Scene View Menu Active".
+First of all open Marking Menu settings window: Stan's Assets -> Marking Menu -> Settings. Please make sure "Scene View Menu Active" toggle is active.
