@@ -9,3 +9,4 @@ To add a new button you need:
 5) Create your own ScriptableObject with public functions you need and add these functions to the UnityEvent field
 
 ![image](https://user-images.githubusercontent.com/57664455/132525703-fc4a1434-b239-444d-941a-66def7b932d3.png)
+![image](https://user-images.githubusercontent.com/57664455/132525938-a81092ae-15d6-4578-9903-d959ff5dddd1.png)
