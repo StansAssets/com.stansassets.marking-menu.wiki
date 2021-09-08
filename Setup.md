@@ -1,7 +1,6 @@
 To add a new button you need:
-1) Find MarkingMenuModel scriptable object
-![](https://prnt.sc/1rktjlx)
-2) Add new item in the Items list
+1) Find MarkingMenuModelContainer scriptable object
+2) Add/delete an item in the Items list
 3) Enter DisplayName, Relative position, Pivot, and Size, and Type of new item
 4) Custom Item Id  must be unique for each item
-5) In BaseEditorActions class add your new item with "Custom Item Id" for the first argument and Action for second
+5) Create your own ScriptableObject with public functions you need and add these functions to the UnityEvent field
