@@ -19,7 +19,7 @@ Note: By default our team provides some common use cases as examples on how Menu
 
 ### Properties
 
-![image](https://i.imgur.com/T3A8dNG.png)
+![image](https://i.imgur.com/PBUqZj6.png)
 
 **Max Selectable Angle** - allows to specify max angle between cursor and element’s position, suitable to select this element
 
