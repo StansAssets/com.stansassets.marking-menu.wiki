@@ -3,3 +3,4 @@
 
 #### Quick start
 * [Add new button](https://github.com/StansAssets/com.stansassets.marking-menu/wiki/Add-new-button)
+* [Configure button](https://github.com/StansAssets/com.stansassets.marking-menu/wiki/Add-new-button)
