@@ -22,7 +22,12 @@ This will create an “Action” ScriptableObject in your currently opened folde
 
 ### Hook up
 
-Navigate back to MarkingMenuModelContainer
+Navigate back to MarkingMenuModelContainer. Choose your created new button in list.
+1. Add UnityEvent, then drag & drop your created ScriptableObject on it.
+2. Select method which will do something 
+3. Use marking menu on scene view and choose your button.
+
+![image](https://i.imgur.com/MA57ZHV.png)
 
 
 
