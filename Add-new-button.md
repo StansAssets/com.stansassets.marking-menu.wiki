@@ -20,6 +20,7 @@ Note: By default our team provides some common use cases as examples on how Menu
 ### Properties
 
 ![image](https://i.imgur.com/T3A8dNG.png)
+
 **Max Selectable Angle** - allows to specify max angle between cursor and element’s position, suitable to select this element
 
 **Display name** - name which will appear on the element itself in the Screen view. Feel free to use any name you want
